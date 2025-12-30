@@ -1,0 +1,75 @@
+Switch#terminal length 0
+Switch#show version
+Cisco IOS XE Software, Version 17.09.03
+Cisco IOS Software [Cupertino], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 17.9.3
+Compiled Mon 12-Dec-22 08:11 by mcpre
+
+ROM: IOS-XE ROMMON
+Uptime is 3 hours, 18 minutes
+System image file is "flash:cat9k_iosxe.17.09.03.SPA.bin"
+
+cisco C9300-48P (X86) processor with 16777216K bytes of memory
+Processor board ID FDO2345ABCD
+
+Switch#show install summary
+[ Install Summary ]
+Active Package: flash:cat9k_iosxe.17.09.03.SPA.bin
+Committed Packages:
+  - cat9k_iosxe.17.09.03.SPA.bin
+
+Switch#show interface status
+Port      Name               Status       Vlan  Duplex Speed Type
+Gi1/0/1   Uplink-Core1       connected    10    full   1000
+Gi1/0/2   Uplink-Core2       connected    10    full   1000
+Gi1/0/3   Server-01          connected    40    full   1000
+Gi1/0/4   Server-02          notconnect   40    auto   auto
+Gi1/0/10  User-PC-01         connected    999   full   1000
+Gi1/0/11  User-PC-02         connected    999   full   1000
+Gi1/0/12  User-PC-03         connected    999   full   1000
+Gi1/0/13  User-PC-04         connected    999   full   1000
+Gi1/0/20  Printer-01         notconnect   30    auto   auto
+Gi1/0/21  Printer-02         notconnect   30    auto   auto
+Gi1/0/48                    connected    trunk full   1000
+
+Switch#show cdp neighbors
+Device ID        Local Intrfce     Holdtme Capability  Platform  Port ID
+CORE-SW-01       Gi1/0/1            142     S I         C9500    Gi1/0/24
+
+Switch#show ip arp
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+Internet  10.10.10.1       1          aabb.cc00.0101  ARPA   Vlan10
+
+Switch#show auth sessions
+Interface  MAC Address     Method  Domain  Status
+Gi1/0/10   aabb.cc00.1001  dot1x   DATA    Unauthorized
+Gi1/0/11   aabb.cc00.1002  dot1x   DATA    Unauthorized
+Gi1/0/12   aabb.cc00.1003  dot1x   DATA    Unauthorized
+Gi1/0/13   aabb.cc00.1004  dot1x   DATA    Unauthorized
+
+Switch#show ip dhcp snooping binding
+MacAddress          IpAddress       Lease(sec) Type        VLAN Interface
+
+Switch#show ip eigrp neighbor
+EIGRP-IPv4 Neighbors for AS(100)
+% EIGRP neighbors not found
+
+Switch#show ip ospf neighbor
+% No OSPF neighbors found
+
+Switch#show ip bgp all summary
+BGP router identifier 10.10.10.1, local AS number 65001
+Neighbor        V    AS      MsgRcvd MsgSent State/PfxRcd
+192.0.2.1       4    65010   0        0       Active
+192.0.2.2       4    65020   0        0       Active
+
+Switch#show vlan brief
+VLAN Name                             Status    Ports
+10   USERS                            active    Gi1/0/1,Gi1/0/2
+30   PRINTERS                        active    Gi1/0/20,Gi1/0/21
+40   SERVERS                         active    Gi1/0/3,Gi1/0/4
+999  QUARANTINE                      active    Gi1/0/10,Gi1/0/11,Gi1/0/12,Gi1/0/13
+
+Switch#show switch
+Switch/Stack Mac Address : aabb.ccdd.eeff
+Switch  Ports  Model        SW Version     SW Image
+*1      48     C9300-48P    17.9.3         INSTALL

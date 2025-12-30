@@ -1,0 +1,86 @@
+.upload-panel {
+   
+  align-items: center;
+  color: rgb(2, 16, 28);  
+  justify-content: space-around;
+  display: flex;
+}
+
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.upload-action button {
+  padding: 8px 16px;
+  font-weight: bold;
+}
+
+.device-header {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  border-bottom: 2px solid #d8ed84;
+  padding-bottom: 10px;
+  background-color: #d8ed84;
+}
+
+.device-meta span {
+  margin-right: 20px;
+  font-size: 14px;
+}
+
+.section-summary {
+  background: #c1acf5;
+  padding: 10px;
+  border-left: 20px solid #007acc;
+  border-right: 20px solid #007acc;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+
+}
+
+.loader {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #007acc;
+}
+
+.row-changed {
+  background-color: #d09090;
+}
+
+.cell-changed {
+  background-color: #ed8123;
+}
+
+table {  
+  border-collapse: collapse;
+  width: 80%;
+  align-items: center;
+  padding-left: 40px;
+}
+
+th {  
+  border: 1px solid black; /* Sets a 1px solid black border for cells */
+  padding: 8px; /* Adds space between content and border */
+  align-items: center;
+  text-align: center;
+  background-color: rgb(41, 105, 105);
+  color: azure;
+}
+
+td {  
+  border: 1px solid black; /* Sets a 1px solid black border for cells */
+  padding: 8px; /* Adds space between content and border */
+  align-items: center;
+  text-align: center;  
+}
+
+.row-removed {
+  background-color: #d09090;
+}

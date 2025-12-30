@@ -1,0 +1,104 @@
+==================================================
+Device: C9300-EDGE-01
+Model: Cisco Catalyst 9300-48P
+Location: DC-01
+Captured On: 2025-12-24 07:05 IST
+==================================================
+
+--------------------------------------------------
+COMMAND: show interface status
+--------------------------------------------------
+Port      Name               Status       Vlan       Duplex  Speed Type
+Gi1/0/1   Uplink_Core_1      connected    trunk      a-full  a-1000 10/100/1000BaseTX
+Gi1/0/2   Uplink_Core_2      connected    trunk      a-full  a-1000 10/100/1000BaseTX
+Gi1/0/3   Server01           connected    20         a-full  a-1000 10/100/1000BaseTX
+Gi1/0/4   Server02           connected    20         a-full  a-1000 10/100/1000BaseTX
+Gi1/0/5   User_Floor1_01     connected    10         a-full  a-100  10/100/1000BaseTX
+Gi1/0/6   User_Floor1_02     connected    10         a-full  a-100  10/100/1000BaseTX
+Gi1/0/7                      notconnect   1          auto    auto   10/100/1000BaseTX
+Gi1/0/8                      notconnect   1          auto    auto   10/100/1000BaseTX
+Gi1/0/47  AP-Floor1          connected    30         a-full  a-1000 10/100/1000BaseTX
+Gi1/0/48  AP-Floor2          connected    30         a-full  a-1000 10/100/1000BaseTX
+
+--------------------------------------------------
+COMMAND: show version
+--------------------------------------------------
+Cisco IOS XE Software, Version 17.09.04
+Cisco IOS Software [Cupertino], Catalyst L3 Switch Software
+Compiled Tue 14-Feb-23 09:18 by mcpre
+
+ROM: IOS-XE ROMMON
+
+C9300-EDGE-01 uptime is 52 days, 4 hours, 17 minutes
+System returned to ROM by PowerOn
+System image file is "flash:packages.conf"
+Last reload reason: Power Failure
+
+This product contains cryptographic features and is subject to
+United States and local country laws governing import, export,
+transfer and use.
+
+Technology Package License Information:
+-------------------------------------------------
+Technology    Technology-package    Technology-package
+              Current               Type
+-------------------------------------------------
+Network       network-advantage     Permanent
+DNA           dna-advantage         Subscription
+
+License Level: Network-Advantage
+Next reload license Level: Network-Advantage
+
+--------------------------------------------------
+COMMAND: show install summary
+--------------------------------------------------
+[ Switch 1 ]
+Installed Package Summary
+-------------------------
+Name: main
+Version: 17.09.04
+Status: Active
+Role: Active
+File: flash:cat9k_iosxe.17.09.04.SPA.bin
+
+Auto upgrade: enabled
+Auto rollback: disabled
+
+--------------------------------------------------
+COMMAND: show ip arp
+--------------------------------------------------
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+Internet  10.10.10.1              2   0050.56bf.1a01  ARPA   Vlan10
+Internet  10.10.10.21             0   a0ec.f9a2.1011  ARPA   Vlan10
+Internet  10.10.10.22             5   a0ec.f9a2.1022  ARPA   Vlan10
+Internet  10.20.20.11            10   0050.56bf.2b11  ARPA   Vlan20
+Internet  10.20.20.12             1   0050.56bf.2b12  ARPA   Vlan20
+Internet  10.30.30.5              0   3c2c.99ff.aa05  ARPA   Vlan30
+
+--------------------------------------------------
+COMMAND: show ip bgp all summary
+--------------------------------------------------
+For address family: IPv4 Unicast
+BGP router identifier 192.168.255.1, local AS number 65010
+BGP table version is 42, main routing table version 42
+
+Neighbor        V    AS      MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+192.168.1.1     4    65001   15432   14321     42      0   0   52d04h   125
+192.168.1.2     4    65002   15398   14298     42      0   0   52d04h   118
+
+For address family: IPv6 Unicast
+Neighbor        V    AS      MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+2001:db8::1     4    65001   8421    8305      42      0   0   31d12h   45
+
+--------------------------------------------------
+COMMAND: show authentication sessions
+--------------------------------------------------
+Interface  MAC Address     Method   Domain  Status         Session ID
+Gi1/0/5    a0ec.f9a2.1011  dot1x    DATA    Authorized     0A1B2C0000001234
+Gi1/0/6    a0ec.f9a2.1022  mab      DATA    Authorized     0A1B2C0000001235
+Gi1/0/47   3c2c.99ff.aa05  mab      DATA    Authorized     0A1B2C0000001236
+Gi1/0/48   3c2c.99ff.aa06  mab      DATA    Authorized     0A1B2C0000001237
+
+--------------------------------------------------
+END OF FILE
+--------------------------------------------------

@@ -1,0 +1,419 @@
+[
+{
+    "device": "C9300-EDGE-01",
+    "model": "Cisco Catalyst 9300-48P",
+    "location": "DC-01",
+    "captured_on": "2025-12-24 07:42 IST",
+    "interface_status_changes": {
+        "Gi1/0/1": {
+            "pre": {
+                "Status": "connected",
+                "Vlan": "trunk",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            },
+            "post": {
+                "Status": "connected",
+                "Vlan": "trunk",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            }
+        },
+        "Gi1/0/2": {
+            "pre": {
+                "Status": "connected",
+                "Vlan": "trunk",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            },
+            "post": {
+                "Status": "connected",
+                "Vlan": "trunk",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            }
+        },
+        "Gi1/0/3": {
+            "pre": {
+                "Status": "connected",
+                "Vlan": "20",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            },
+            "post": {
+                "Status": "connected",
+                "Vlan": "20",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            }
+        },
+        "Gi1/0/4": {
+            "pre": {
+                "Status": "connected",
+                "Vlan": "20",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            },
+            "post": {
+                "Status": "notconnect",
+                "Vlan": "20",
+                "Duplex": "auto",
+                "Speed": "auto"
+            }
+        },
+        "Gi1/0/5": {
+            "pre": {
+                "Status": "connected",
+                "Vlan": "10",
+                "Duplex": "a-full",
+                "Speed": "a-100"
+            },
+            "post": {
+                "Status": "connected",
+                "Vlan": "10",
+                "Duplex": "a-full",
+                "Speed": "a-100"
+            }
+        },
+        "Gi1/0/6": {
+            "pre": {
+                "Status": "connected",
+                "Vlan": "10",
+                "Duplex": "a-full",
+                "Speed": "a-100"
+            },
+            "post": {
+                "Status": "notconnect",
+                "Vlan": "10",
+                "Duplex": "auto",
+                "Speed": "auto"
+            }
+        },
+        "Gi1/0/7": {
+            "pre": {
+                "Status": "notconnect",
+                "Vlan": "1",
+                "Duplex": "auto",
+                "Speed": "auto"
+            },
+            "post": {
+                "Status": "notconnect",
+                "Vlan": "1",
+                "Duplex": "auto",
+                "Speed": "auto"
+            }
+        },
+        "Gi1/0/8": {
+            "pre": {
+                "Status": "notconnect",
+                "Vlan": "1",
+                "Duplex": "auto",
+                "Speed": "auto"
+            },
+            "post": {
+                "Status": "notconnect",
+                "Vlan": "1",
+                "Duplex": "auto",
+                "Speed": "auto"
+            }
+        },
+        "Gi1/0/47": {
+            "pre": {
+                "Status": "connected",
+                "Vlan": "30",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            },
+            "post": {
+                "Status": "connected",
+                "Vlan": "30",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            }
+        },
+        "Gi1/0/48": {
+            "pre": {
+                "Status": "connected",
+                "Vlan": "30",
+                "Duplex": "a-full",
+                "Speed": "a-1000"
+            },
+            "post": {
+                "Status": "notconnect",
+                "Vlan": "30",
+                "Duplex": "auto",
+                "Speed": "auto"
+            }
+        }
+    },
+    "version_info": {
+        "pre": {
+            "software_version": "17.09.04",
+            "software_name": "Cisco IOS XE Software, Version 17.09.04",
+            "software_build": "[Cupertino]",
+            "compiled_date": "Tue 14-Feb-23 09:18",
+            "system_uptime": "52 days, 4 hours, 17 minutes"
+        },
+        "post": {
+            "software_version": "17.12.02",
+            "software_name": "Cisco IOS XE Software, Version 17.12.02",
+            "software_build": "[Dublin]",
+            "compiled_date": "Thu 08-Aug-24 21:44",
+            "system_uptime": "3 days, 1 hour, 6 minutes"
+        }
+    },
+    "install_summary": {
+        "pre": {
+            "package_name": "main",
+            "version": "17.09.04",
+            "status": "Active",
+            "role": "Active"
+        },
+        "post": {
+            "package_name": "main",
+            "version": "17.12.02",
+            "status": "Active",
+            "role": "Active"
+        }
+    },
+    "arp_table": {
+        "pre": [
+            {
+                "Protocol": "Internet",
+                "Address": "10.10.10.1",
+                "Age": "2",
+                "MAC": "0050.56bf.1a01",
+                "Type": "ARPA",
+                "Interface": "Vlan10"
+            },
+            {
+                "Protocol": "Internet",
+                "Address": "10.10.10.21",
+                "Age": "0",
+                "MAC": "a0ec.f9a2.1011",
+                "Type": "ARPA",
+                "Interface": "Vlan10"
+            },
+            {
+                "Protocol": "Internet",
+                "Address": "10.10.10.22",
+                "Age": "5",
+                "MAC": "a0ec.f9a2.1022",
+                "Type": "ARPA",
+                "Interface": "Vlan10"
+            },
+            {
+                "Protocol": "Internet",
+                "Address": "10.20.20.11",
+                "Age": "10",
+                "MAC": "0050.56bf.2b11",
+                "Type": "ARPA",
+                "Interface": "Vlan20"
+            },
+            {
+                "Protocol": "Internet",
+                "Address": "10.20.20.12",
+                "Age": "1",
+                "MAC": "0050.56bf.2b12",
+                "Type": "ARPA",
+                "Interface": "Vlan20"
+            },
+            {
+                "Protocol": "Internet",
+                "Address": "10.30.30.5",
+                "Age": "0",
+                "MAC": "3c2c.99ff.aa05",
+                "Type": "ARPA",
+                "Interface": "Vlan30"
+            }
+        ],
+        "post": [
+            {
+                "Protocol": "Internet",
+                "Address": "10.10.10.1",
+                "Age": "1",
+                "MAC": "0050.56bf.1a01",
+                "Type": "ARPA",
+                "Interface": "Vlan10"
+            },
+            {
+                "Protocol": "Internet",
+                "Address": "10.10.10.21",
+                "Age": "7",
+                "MAC": "a0ec.f9a2.1011",
+                "Type": "ARPA",
+                "Interface": "Vlan10"
+            },
+            {
+                "Protocol": "Internet",
+                "Address": "10.20.20.11",
+                "Age": "3",
+                "MAC": "0050.56bf.2b11",
+                "Type": "ARPA",
+                "Interface": "Vlan20"
+            },
+            {
+                "Protocol": "Internet",
+                "Address": "10.30.30.5",
+                "Age": "0",
+                "MAC": "3c2c.99ff.aa05",
+                "Type": "ARPA",
+                "Interface": "Vlan30"
+            }
+        ]
+    },
+    "bgp_summary": {
+        "pre": {
+            "address_family": "IPv4 Unicast",
+            "router_id": "192.168.255.1",
+            "table_version": 42,
+            "main_table_version": 42,
+            "neighbors": [
+                {
+                    "neighbor_ip": "192.168.1.1",
+                    "V": 4,
+                    "AS": 65001,
+                    "MsgRcvd": 15432,
+                    "MsgSent": 14321,
+                    "TblVer": 42,
+                    "InQ": 0,
+                    "OutQ": 0,
+                    "UpDown": "52d04h",
+                    "State": "125"
+                },
+                {
+                    "neighbor_ip": "192.168.1.2",
+                    "V": 4,
+                    "AS": 65002,
+                    "MsgRcvd": 15398,
+                    "MsgSent": 14298,
+                    "TblVer": 42,
+                    "InQ": 0,
+                    "OutQ": 0,
+                    "UpDown": "52d04h",
+                    "State": "118"
+                }
+            ]
+        },
+        "post": {
+            "address_family": "IPv4 Unicast",
+            "router_id": "192.168.255.1",
+            "table_version": 18,
+            "main_table_version": 18,
+            "neighbors": [
+                {
+                    "neighbor_ip": "192.168.1.1",
+                    "V": 4,
+                    "AS": 65001,
+                    "MsgRcvd": 162,
+                    "MsgSent": 149,
+                    "TblVer": 18,
+                    "InQ": 0,
+                    "OutQ": 0,
+                    "UpDown": "00:14:32",
+                    "State": "Active"
+                },
+                {
+                    "neighbor_ip": "192.168.1.2",
+                    "V": 4,
+                    "AS": 65002,
+                    "MsgRcvd": 948,
+                    "MsgSent": 931,
+                    "TblVer": 18,
+                    "InQ": 0,
+                    "OutQ": 0,
+                    "UpDown": "3d01h",
+                    "State": "121"
+                }
+            ]
+        }
+    },
+    "authentication_sessions": {
+        "pre": [
+            {
+                "Interface": "Gi1/0/5",
+                "MAC": "a0ec.f9a2.1011",
+                "Method": "dot1x",
+                "Domain": "DATA",
+                "Status": "Authorized",
+                "SessionID": "0A1B2C0000001234"
+            },
+            {
+                "Interface": "Gi1/0/6",
+                "MAC": "a0ec.f9a2.1022",
+                "Method": "mab",
+                "Domain": "DATA",
+                "Status": "Authorized",
+                "SessionID": "0A1B2C0000001235"
+            },
+            {
+                "Interface": "Gi1/0/47",
+                "MAC": "3c2c.99ff.aa05",
+                "Method": "mab",
+                "Domain": "DATA",
+                "Status": "Authorized",
+                "SessionID": "0A1B2C0000001236"
+            },
+            {
+                "Interface": "Gi1/0/48",
+                "MAC": "3c2c.99ff.aa06",
+                "Method": "mab",
+                "Domain": "DATA",
+                "Status": "Authorized",
+                "SessionID": "0A1B2C0000001237"
+            }
+        ],
+        "post": [
+            {
+                "Interface": "Gi1/0/5",
+                "MAC": "a0ec.f9a2.1011",
+                "Method": "dot1x",
+                "Domain": "DATA",
+                "Status": "Authorized",
+                "SessionID": "0A1B2C0000002231"
+            },
+            {
+                "Interface": "Gi1/0/47",
+                "MAC": "3c2c.99ff.aa05",
+                "Method": "mab",
+                "Domain": "DATA",
+                "Status": "Authorized",
+                "SessionID": "0A1B2C0000002232"
+            }
+        ]
+    }
+},
+ 
+  {
+    "section_summaries": {
+    "interface_status_changes_summary": [
+      "Gi1/0/4: Changed from connected VLAN 20 with full duplex and 1000 Mbps to notconnect with auto duplex and auto speed",
+      "Gi1/0/6: Changed from connected VLAN 10 with full duplex and 100 Mbps to notconnect with auto duplex and auto speed",
+      "Gi1/0/7 and Gi1/0/8: Changed from notconnect with auto duplex and auto speed to notconnect with auto duplex and auto speed (no change)",
+      "Gi1/0/2, Gi1/0/3, Gi1/0/5, Gi1/0/47, Gi1/0/48: No change in status or VLAN"
+    ],
+    "version_changes": [
+      "Software version upgraded from 17.09.04 to 17.12.02",
+      "System uptime changed from 52 days to 3 days, 1 hour, 6 minutes",
+      "System reload reason changed from Power Failure to Software Upgrade"
+    ],
+    "bgp_changes_summary": [
+      "BGP table version updated from 42 to 18",
+      "BGP neighbor status for 192.168.1.1 changed from '125' in pre to 'Active' in post with fewer message counts",
+      "BGP neighbor status for 192.168.1.2 changed from '118' in pre to '121' in post with fewer message counts",
+      "IPv6 neighbor 2001:db8::1 status changed from 45 to 44 across the upgrade"        
+    ],
+    "arp_table_changes": [
+      "Entries for 10.10.10.1, 10.10.10.21, 10.20.20.12, 10.30.30.5 changed Age values and some MAC addresses, with 10.10.10.22 and 10.20.20.11 entries removed"
+    ],
+    "authentication_sessions_summary": [
+      "Session for Gi1/0/6 and Gi1/0/48 removed from post output",
+      "Remaining sessions for Gi1/0/5 and Gi1/0/47 are authorized with identical MACs"   
+    ],
+    "install_summary": [
+      "Version upgraded from 17.09.04 to 17.12.02",
+      "Additional SMU 'IPv4 BGP Stability Fix' installed and activated in post-upgrade"  
+    ]
+  }
+}
+]

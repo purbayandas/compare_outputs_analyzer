@@ -1,0 +1,92 @@
+Switch#terminal length 0
+Switch#show version
+Cisco IOS XE Software, Version 17.06.04
+Cisco IOS Software [Amsterdam], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 17.6.4
+Compiled Wed 10-Mar-21 12:33 by mcpre
+
+ROM: IOS-XE ROMMON
+Uptime is 2 years, 14 weeks, 3 days, 2 hours, 15 minutes
+System image file is "flash:cat9k_iosxe.17.06.04.SPA.bin"
+
+cisco C9300-48P (X86) processor with 16777216K bytes of memory
+Processor board ID FDO2345ABCD
+Model Number : C9300-48P
+System Serial Number : FDO2345ABCD
+
+Switch#show install summary
+[ Install Summary ]
+Active Package: flash:cat9k_iosxe.17.06.04.SPA.bin
+Committed Packages:
+  - cat9k_iosxe.17.06.04.SPA.bin
+
+Switch#show interface status
+Port      Name               Status       Vlan  Duplex Speed Type
+Gi1/0/1   Uplink-Core1       connected    10    full   1000  10/100/1000BaseTX
+Gi1/0/2   Uplink-Core2       connected    10    full   1000  10/100/1000BaseTX
+Gi1/0/3   Server-01          connected    40    full   1000  10/100/1000BaseTX
+Gi1/0/4   Server-02          connected    40    full   1000  10/100/1000BaseTX
+Gi1/0/10  User-PC-01         connected    20    full   1000  10/100/1000BaseTX
+Gi1/0/11  User-PC-02         connected    20    full   1000  10/100/1000BaseTX
+Gi1/0/12  User-PC-03         connected    20    full   1000  10/100/1000BaseTX
+Gi1/0/13  User-PC-04         connected    20    full   1000  10/100/1000BaseTX
+Gi1/0/20  Printer-01         connected    30    full   100
+Gi1/0/21  Printer-02         connected    30    full   100
+Gi1/0/48                    connected    trunk full   1000
+
+Switch#show cdp neighbors
+Device ID        Local Intrfce     Holdtme Capability  Platform  Port ID
+CORE-SW-01       Gi1/0/1            145     S I         C9500    Gi1/0/24
+CORE-SW-02       Gi1/0/2            131     S I         C9500    Gi1/0/24
+ACCESS-SW-02     Gi1/0/48           156     S I         C9300    Gi1/0/48
+
+Switch#show ip arp
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+Internet  10.10.10.1       12         aabb.cc00.0101  ARPA   Vlan10
+Internet  10.20.20.15      5          aabb.cc00.020f  ARPA   Vlan20
+Internet  10.20.20.16      7          aabb.cc00.0210  ARPA   Vlan20
+Internet  10.40.40.11      3          aabb.cc00.0411  ARPA   Vlan40
+
+Switch#show auth sessions
+Interface  MAC Address     Method  Domain  Status
+Gi1/0/10   aabb.cc00.1001  dot1x   DATA    Authorized
+Gi1/0/11   aabb.cc00.1002  dot1x   DATA    Authorized
+Gi1/0/12   aabb.cc00.1003  dot1x   DATA    Authorized
+Gi1/0/13   aabb.cc00.1004  dot1x   DATA    Authorized
+Gi1/0/20   aabb.cc00.2001  mab     DATA    Authorized
+Gi1/0/21   aabb.cc00.2002  mab     DATA    Authorized
+
+Switch#show ip dhcp snooping binding
+MacAddress          IpAddress       Lease(sec) Type        VLAN Interface
+aabb.cc00.1001      10.20.20.15     84200      dhcp-snoop  20   Gi1/0/10
+aabb.cc00.1002      10.20.20.16     83900      dhcp-snoop  20   Gi1/0/11
+aabb.cc00.1003      10.20.20.17     83200      dhcp-snoop  20   Gi1/0/12
+aabb.cc00.1004      10.20.20.18     83000      dhcp-snoop  20   Gi1/0/13
+
+Switch#show ip eigrp neighbor
+EIGRP-IPv4 Neighbors for AS(100)
+H Address        Interface     Hold Uptime    SRTT   RTO  Q  Seq
+0 10.10.10.2     Gi1/0/1       12   2y14w     10     200  0  45
+1 10.10.10.3     Gi1/0/2       13   2y14w     12     200  0  22
+
+Switch#show ip ospf neighbor
+Neighbor ID     Pri State           Dead Time Address     Interface
+2.2.2.2           1 FULL/DR         00:00:33  10.10.10.2  Gi1/0/1
+3.3.3.3           1 FULL/BDR        00:00:36  10.10.10.3  Gi1/0/2
+
+Switch#show ip bgp all summary
+BGP router identifier 10.10.10.1, local AS number 65001
+Neighbor        V    AS      MsgRcvd MsgSent State/PfxRcd
+192.0.2.1       4    65010   124455  124321  120
+192.0.2.2       4    65020   118233  118190  98
+
+Switch#show vlan brief
+VLAN Name                             Status    Ports
+10   USERS                            active    Gi1/0/1,Gi1/0/2
+20   DATA                             active    Gi1/0/10,Gi1/0/11,Gi1/0/12,Gi1/0/13
+30   PRINTERS                        active    Gi1/0/20,Gi1/0/21
+40   SERVERS                         active    Gi1/0/3,Gi1/0/4
+
+Switch#show switch
+Switch/Stack Mac Address : aabb.ccdd.eeff
+Switch  Ports  Model        SW Version     SW Image
+*1      48     C9300-48P    17.6.4         INSTALL

@@ -1,0 +1,91 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.switch-danger .form-check-input:checked {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.switch-danger .form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25);
+  padding-left: 20px;
+}
+
+/* Base header color */
+.accordion-danger .accordion-button {
+  background-color: #dc3545; /* Bootstrap danger */
+  color: #fff;
+}
+
+/* Expanded state */
+.accordion-danger .accordion-button:not(.collapsed) {
+  background-color: #bb2d3b;
+  color: #fff;
+}
+
+/* Arrow icon color */
+.accordion-danger .accordion-button::after {
+  filter: invert(1);
+}
+
+/* Body (optional) */
+.accordion-danger .accordion-body {
+  background-color: #fff;
+}
+.accordion-section .accordion-button {
+  display:flex;  
+  justify-content: center;
+  font-weight: 600;
+}
+
+.accordion-rounded {
+  border-radius: 0.75rem;          /* 12px */
+  overflow: hidden;                /* IMPORTANT */
+}
+
+.accordion-centered .accordion-button {
+  justify-content: center;   /* horizontal center */
+  text-align: center;
+}
+
+/* Keep the expand arrow on the right */
+.accordion-centered .accordion-button::after {
+  position: absolute;
+  right: 1rem;
+}

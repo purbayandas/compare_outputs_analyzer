@@ -1,0 +1,690 @@
+[
+  {
+    "device": "C9300-EDGE-01",
+    "model": "Cisco Catalyst 9300-48P",
+    "location": "DC-01",
+    "captured_on": "2025-12-24 07:42 IST",
+    "cdp_neighbors": {
+      "pre": [
+        {
+          "Device ID": "CORE-SW-01",
+          "Local Intrfce": "Gi1/0/1",
+          "Holdtme": 145,
+          "Capability": "S I",
+          "Platform": "C9500",
+          "Port ID": "Gi1/0/24"
+        },
+        {
+          "Device ID": "CORE-SW-02",
+          "Local Intrfce": "Gi1/0/2",
+          "Holdtme": 131,
+          "Capability": "S I",
+          "Platform": "C9500",
+          "Port ID": "Gi1/0/24"
+        },
+        {
+          "Device ID": "ACCESS-SW-02",
+          "Local Intrfce": "Gi1/0/48",
+          "Holdtme": 156,
+          "Capability": "S I",
+          "Platform": "C9300",
+          "Port ID": "Gi1/0/48"
+        }
+      ],
+      "post": [
+        {
+          "Device ID": "CORE-SW-01",
+          "Local Intrfce": "Gi1/0/1",
+          "Holdtme": 142,
+          "Capability": "S I",
+          "Platform": "C9500",
+          "Port ID": "Gi1/0/24"
+        }
+      ]
+    },
+    "interface_status_changes": {
+      "Gi1/0/1": {
+        "pre": {
+          "Status": "connected",
+          "Vlan": "trunk",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        },
+        "post": {
+          "Status": "connected",
+          "Vlan": "trunk",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        }
+      },
+      "Gi1/0/2": {
+        "pre": {
+          "Status": "connected",
+          "Vlan": "trunk",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        },
+        "post": {
+          "Status": "connected",
+          "Vlan": "trunk",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        }
+      },
+      "Gi1/0/3": {
+        "pre": {
+          "Status": "connected",
+          "Vlan": "20",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        },
+        "post": {
+          "Status": "connected",
+          "Vlan": "20",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        }
+      },
+      "Gi1/0/4": {
+        "pre": {
+          "Status": "connected",
+          "Vlan": "20",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        },
+        "post": {
+          "Status": "notconnect",
+          "Vlan": "20",
+          "Duplex": "auto",
+          "Speed": "auto"
+        }
+      },
+      "Gi1/0/5": {
+        "pre": {
+          "Status": "connected",
+          "Vlan": "10",
+          "Duplex": "a-full",
+          "Speed": "a-100"
+        },
+        "post": {
+          "Status": "connected",
+          "Vlan": "10",
+          "Duplex": "a-full",
+          "Speed": "a-100"
+        }
+      },
+      "Gi1/0/6": {
+        "pre": {
+          "Status": "connected",
+          "Vlan": "10",
+          "Duplex": "a-full",
+          "Speed": "a-100"
+        },
+        "post": {
+          "Status": "notconnect",
+          "Vlan": "10",
+          "Duplex": "auto",
+          "Speed": "auto"
+        }
+      },
+      "Gi1/0/7": {
+        "pre": {
+          "Status": "notconnect",
+          "Vlan": "1",
+          "Duplex": "auto",
+          "Speed": "auto"
+        },
+        "post": {
+          "Status": "notconnect",
+          "Vlan": "1",
+          "Duplex": "auto",
+          "Speed": "auto"
+        }
+      },
+      "Gi1/0/8": {
+        "pre": {
+          "Status": "notconnect",
+          "Vlan": "1",
+          "Duplex": "auto",
+          "Speed": "auto"
+        },
+        "post": {
+          "Status": "notconnect",
+          "Vlan": "1",
+          "Duplex": "auto",
+          "Speed": "auto"
+        }
+      },
+      "Gi1/0/47": {
+        "pre": {
+          "Status": "connected",
+          "Vlan": "30",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        },
+        "post": {
+          "Status": "connected",
+          "Vlan": "30",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        }
+      },
+      "Gi1/0/48": {
+        "pre": {
+          "Status": "connected",
+          "Vlan": "30",
+          "Duplex": "a-full",
+          "Speed": "a-1000"
+        },
+        "post": {
+          "Status": "notconnect",
+          "Vlan": "30",
+          "Duplex": "auto",
+          "Speed": "auto"
+        }
+      }
+    },
+    "version_info": {
+      "pre": {
+        "software_version": "17.09.04",
+        "software_name": "Cisco IOS XE Software, Version 17.09.04",
+        "software_build": "[Cupertino]",
+        "compiled_date": "Tue 14-Feb-23 09:18",
+        "system_uptime": "52 days, 4 hours, 17 minutes"
+      },
+      "post": {
+        "software_version": "17.12.02",
+        "software_name": "Cisco IOS XE Software, Version 17.12.02",
+        "software_build": "[Dublin]",
+        "compiled_date": "Thu 08-Aug-24 21:44",
+        "system_uptime": "3 days, 1 hour, 6 minutes"
+      }
+    },
+    "install_summary": {
+      "pre": {
+        "package_name": "main",
+        "version": "17.09.04",
+        "status": "Active",
+        "role": "Active"
+      },
+      "post": {
+        "package_name": "main",
+        "version": "17.12.02",
+        "status": "Active",
+        "role": "Active"
+      }
+    },
+    "arp_table": {
+      "pre": [
+        {
+          "Protocol": "Internet",
+          "Address": "10.10.10.1",
+          "Age": "2",
+          "MAC": "0050.56bf.1a01",
+          "Type": "ARPA",
+          "Interface": "Vlan10"
+        },
+        {
+          "Protocol": "Internet",
+          "Address": "10.10.10.21",
+          "Age": "0",
+          "MAC": "a0ec.f9a2.1011",
+          "Type": "ARPA",
+          "Interface": "Vlan10"
+        },
+        {
+          "Protocol": "Internet",
+          "Address": "10.10.10.22",
+          "Age": "5",
+          "MAC": "a0ec.f9a2.1022",
+          "Type": "ARPA",
+          "Interface": "Vlan10"
+        },
+        {
+          "Protocol": "Internet",
+          "Address": "10.20.20.11",
+          "Age": "10",
+          "MAC": "0050.56bf.2b11",
+          "Type": "ARPA",
+          "Interface": "Vlan20"
+        },
+        {
+          "Protocol": "Internet",
+          "Address": "10.20.20.12",
+          "Age": "1",
+          "MAC": "0050.56bf.2b12",
+          "Type": "ARPA",
+          "Interface": "Vlan20"
+        },
+        {
+          "Protocol": "Internet",
+          "Address": "10.30.30.5",
+          "Age": "0",
+          "MAC": "3c2c.99ff.aa05",
+          "Type": "ARPA",
+          "Interface": "Vlan30"
+        }
+      ],
+      "post": [
+        {
+          "Protocol": "Internet",
+          "Address": "10.10.10.1",
+          "Age": "1",
+          "MAC": "0050.56bf.1a01",
+          "Type": "ARPA",
+          "Interface": "Vlan10"
+        },
+        {
+          "Protocol": "Internet",
+          "Address": "10.10.10.21",
+          "Age": "7",
+          "MAC": "a0ec.f9a2.1011",
+          "Type": "ARPA",
+          "Interface": "Vlan10"
+        },
+        {
+          "Protocol": "Internet",
+          "Address": "10.20.20.11",
+          "Age": "3",
+          "MAC": "0050.56bf.2b11",
+          "Type": "ARPA",
+          "Interface": "Vlan20"
+        },
+        {
+          "Protocol": "Internet",
+          "Address": "10.30.30.5",
+          "Age": "0",
+          "MAC": "3c2c.99ff.aa05",
+          "Type": "ARPA",
+          "Interface": "Vlan30"
+        }
+      ]
+    },
+    "bgp_summary": {
+      "pre": {
+        "address_family": "IPv4 Unicast",
+        "router_id": "192.168.255.1",
+        "table_version": 42,
+        "main_table_version": 42,
+        "neighbors": [
+          {
+            "neighbor_ip": "192.168.1.1",
+            "V": 4,
+            "AS": 65001,
+            "MsgRcvd": 15432,
+            "MsgSent": 14321,
+            "TblVer": 42,
+            "InQ": 0,
+            "OutQ": 0,
+            "UpDown": "52d04h",
+            "State": "125"
+          },
+          {
+            "neighbor_ip": "192.168.1.2",
+            "V": 4,
+            "AS": 65002,
+            "MsgRcvd": 15398,
+            "MsgSent": 14298,
+            "TblVer": 42,
+            "InQ": 0,
+            "OutQ": 0,
+            "UpDown": "52d04h",
+            "State": "118"
+          }
+        ]
+      },
+      "post": {
+        "address_family": "IPv4 Unicast",
+        "router_id": "192.168.255.1",
+        "table_version": 18,
+        "main_table_version": 18,
+        "neighbors": [
+          {
+            "neighbor_ip": "192.168.1.1",
+            "V": 4,
+            "AS": 65001,
+            "MsgRcvd": 162,
+            "MsgSent": 149,
+            "TblVer": 18,
+            "InQ": 0,
+            "OutQ": 0,
+            "UpDown": "00:14:32",
+            "State": "Active"
+          },
+          {
+            "neighbor_ip": "192.168.1.2",
+            "V": 4,
+            "AS": 65002,
+            "MsgRcvd": 948,
+            "MsgSent": 931,
+            "TblVer": 18,
+            "InQ": 0,
+            "OutQ": 0,
+            "UpDown": "3d01h",
+            "State": "121"
+          }
+        ]
+      }
+    },
+    "authentication_sessions": {
+      "pre": [
+        {
+          "Interface": "Gi1/0/5",
+          "MAC": "a0ec.f9a2.1011",
+          "Method": "dot1x",
+          "Domain": "DATA",
+          "Status": "Authorized",
+          "SessionID": "0A1B2C0000001234"
+        },
+        {
+          "Interface": "Gi1/0/6",
+          "MAC": "a0ec.f9a2.1022",
+          "Method": "mab",
+          "Domain": "DATA",
+          "Status": "Authorized",
+          "SessionID": "0A1B2C0000001235"
+        },
+        {
+          "Interface": "Gi1/0/47",
+          "MAC": "3c2c.99ff.aa05",
+          "Method": "mab",
+          "Domain": "DATA",
+          "Status": "Authorized",
+          "SessionID": "0A1B2C0000001236"
+        },
+        {
+          "Interface": "Gi1/0/48",
+          "MAC": "3c2c.99ff.aa06",
+          "Method": "mab",
+          "Domain": "DATA",
+          "Status": "Authorized",
+          "SessionID": "0A1B2C0000001237"
+        }
+      ],
+      "post": [
+        {
+          "Interface": "Gi1/0/5",
+          "MAC": "a0ec.f9a2.1011",
+          "Method": "dot1x",
+          "Domain": "DATA",
+          "Status": "Authorized",
+          "SessionID": "0A1B2C0000002231"
+        },
+        {
+          "Interface": "Gi1/0/47",
+          "MAC": "3c2c.99ff.aa05",
+          "Method": "mab",
+          "Domain": "DATA",
+          "Status": "Authorized",
+          "SessionID": "0A1B2C0000002232"
+        }
+      ]
+    },
+    "dhcp_snooping_binding": {
+      "pre": [
+        {
+          "MacAddress": "aabb.cc00.1001",
+          "IpAddress": "10.20.20.15",
+          "Lease(sec)": 84200,
+          "Type": "dhcp-snoop",
+          "VLAN": 20,
+          "Interface": "Gi1/0/10"
+        },
+        {
+          "MacAddress": "aabb.cc00.1002",
+          "IpAddress": "10.20.20.16",
+          "Lease(sec)": 83900,
+          "Type": "dhcp-snoop",
+          "VLAN": 20,
+          "Interface": "Gi1/0/11"
+        },
+        {
+          "MacAddress": "aabb.cc00.1003",
+          "IpAddress": "10.20.20.17",
+          "Lease(sec)": 83200,
+          "Type": "dhcp-snoop",
+          "VLAN": 20,
+          "Interface": "Gi1/0/12"
+        },
+        {
+          "MacAddress": "aabb.cc00.1004",
+          "IpAddress": "10.20.20.18",
+          "Lease(sec)": 83000,
+          "Type": "dhcp-snoop",
+          "VLAN": 20,
+          "Interface": "Gi1/0/13"
+        }
+      ],
+      "post": []
+    },
+    "eigrp_neighbors": {
+      "pre": [
+        {
+          "H": 0,
+          "Address": "10.10.10.2",
+          "Interface": "Gi1/0/1",
+          "Hold": 12,
+          "Uptime": "2y14w",
+          "SRTT": 10,
+          "RTO": 200,
+          "Q": 0,
+          "Seq": 45
+        },
+        {
+          "H": 1,
+          "Address": "10.10.10.3",
+          "Interface": "Gi1/0/2",
+          "Hold": 13,
+          "Uptime": "2y14w",
+          "SRTT": 12,
+          "RTO": 200,
+          "Q": 0,
+          "Seq": 22
+        }
+      ],
+      "post": []
+    },
+    "ospf_neighbors": {
+      "pre": [
+        {
+          "ID": "2.2.2.2",
+          "Pri": 1,
+          "State": "FULL/DR",
+          "Dead Time": "00:00:33",
+          "Address": "10.10.10.2",
+          "Interface": "Gi1/0/1"
+        },
+        {
+          "ID": "3.3.3.3",
+          "Pri": 1,
+          "State": "FULL/BDR",
+          "Dead Time": "00:00:36",
+          "Address": "10.10.10.3",
+          "Interface": "Gi1/0/2"
+        }
+      ],
+      "post": []
+    },
+    "vlan_brief": {
+      "pre": [
+        {
+          "VLAN": 10,
+          "Name": "USERS",
+          "Status": "active",
+          "Ports": "Gi1/0/1,Gi1/0/2"
+        },
+        {
+          "VLAN": 20,
+          "Name": "DATA",
+          "Status": "active",
+          "Ports": "Gi1/0/10,Gi1/0/11,Gi1/0/12,Gi1/0/13"
+        },
+        {
+          "VLAN": 30,
+          "Name": "PRINTERS",
+          "Status": "active",
+          "Ports": "Gi1/0/20,Gi1/0/21"
+        },
+        {
+          "VLAN": 40,
+          "Name": "SERVERS",
+          "Status": "active",
+          "Ports": "Gi1/0/3,Gi1/0/4"
+        }
+      ],
+      "post": [
+        {
+          "VLAN": 10,
+          "Name": "USERS",
+          "Status": "active",
+          "Ports": "Gi1/0/1,Gi1/0/2"
+        },
+        {
+          "VLAN": 30,
+          "Name": "PRINTERS",
+          "Status": "active",
+          "Ports": "Gi1/0/20,Gi1/0/21"
+        },
+        {
+          "VLAN": 40,
+          "Name": "SERVERS",
+          "Status": "active",
+          "Ports": "Gi1/0/3,Gi1/0/4"
+        },
+        {
+          "VLAN": 999,
+          "Name": "QUARANTINE",
+          "Status": "active",
+          "Ports": "Gi1/0/10,Gi1/0/11,Gi1/0/12,Gi1/0/13"
+        }
+      ]
+    },
+    "switch_info": {
+      "pre": {
+        "1": {
+          "Role": "Active",
+          "Mac Address": "aabb.ccdd.ee01",
+          "Priority": 15,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "2": {
+          "Role": "Standby",
+          "Mac Address": "aabb.ccdd.ee02",
+          "Priority": 14,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "3": {
+          "Role": "Member",
+          "Mac Address": "aabb.ccdd.ee03",
+          "Priority": 13,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "4": {
+          "Role": "Member",
+          "Mac Address": "aabb.ccdd.ee04",
+          "Priority": 12,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "5": {
+          "Role": "Member",
+          "Mac Address": "aabb.ccdd.ee05",
+          "Priority": 11,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "6": {
+          "Role": "Member",
+          "Mac Address": "aabb.ccdd.ee06",
+          "Priority": 10,
+          "Version": "V02",
+          "State": "Ready"
+        }
+      },
+      "post": {
+        "1": {
+          "Role": "Standby",
+          "Mac Address": "aabb.ccdd.ee01",
+          "Priority": 15,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "2": {
+          "Role": "Active",
+          "Mac Address": "aabb.ccdd.ee02",
+          "Priority": 14,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "3": {
+          "Role": "Member",
+          "Mac Address": "aabb.ccdd.ee03",
+          "Priority": 13,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "4": {
+          "Role": "Member",
+          "Mac Address": "aabb.ccdd.ee04",
+          "Priority": 12,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "5": {
+          "Role": "Member",
+          "Mac Address": "aabb.ccdd.ee05",
+          "Priority": 11,
+          "Version": "V02",
+          "State": "Ready"
+        },
+        "6": {
+          "Role": "Member",
+          "Mac Address": "aabb.ccdd.ee06",
+          "Priority": 10,
+          "Version": "V02",
+          "State": "Ready"
+        }
+      }
+    }
+  },
+  {
+    "section_summaries": {
+      "version": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "install": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "interface_status": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "cdp_neighbors": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "arp": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "auth_sessions": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "eigrp_neighbors": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "ospf_neighbors": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "bgp_summary": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "vlan_brief": [
+        "provide summary of changes in this section in bullet points"
+      ],
+      "switch_info": [
+        "provide summary of changes in this section in bullet points"
+      ]
+    }
+  }
+]

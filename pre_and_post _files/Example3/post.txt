@@ -1,0 +1,67 @@
+C9300-STACK#show version
+Cisco IOS XE Software, Version 17.09.03
+Cisco IOS Software [Amsterdam], Catalyst L3 Switch Software
+Compiled Mon 12-Dec-22 08:11 by mcpre
+
+ROM: IOS-XE ROMMON
+
+C9300-STACK uptime is 3 hours, 18 minutes
+System returned to ROM by Reload Command
+
+System image file is "flash:packages.conf"
+
+License Level: Network Advantage
+License Type: Permanent
+
+------------------------------------------------------
+
+C9300-STACK#show cdp neighbors
+Capability Codes: R - Router, S - Switch, I - IGMP
+
+Device ID        Local Intf     Holdtme    Capability  Platform  Port ID
+CORE-SW-01       Gi1/0/1         143        R S I       C9500     Gi1/0/24
+
+------------------------------------------------------
+
+C9300-STACK#show interface status
+Port      Name               Status       Vlan  Duplex Speed Type
+Gi1/0/1   Uplink-Core1       connected    10    full   1000  10/100/1000BaseTX
+Gi1/0/2   Uplink-Core2       connected    10    full   1000  10/100/1000BaseTX
+Gi1/0/3   Server01           connected    40    full   1000  10/100/1000BaseTX
+Gi1/0/4   Server02           notconnect   40    auto   auto  10/100/1000BaseTX
+Gi1/0/10  User-PC01          connected    999   full   1000  10/100/1000BaseTX
+Gi1/0/11  User-PC02          connected    999   full   1000  10/100/1000BaseTX
+Gi1/0/12  User-PC03          notconnect   20    auto   auto  10/100/1000BaseTX
+Gi1/0/13  User-PC04          notconnect   20    auto   auto  10/100/1000BaseTX
+
+------------------------------------------------------
+
+C9300-STACK#show ip eigrp summary
+EIGRP-IPv4 Neighbors for AS(100)
+H   Address         Interface      Hold Uptime    SRTT   RTO  Q Seq
+0   10.10.10.2      Gi1/0/1         12   00:02:41  14     200  0  18
+1   10.10.10.3      Gi1/0/2         13   00:02:35  16     200  0  11
+
+------------------------------------------------------
+
+C9300-STACK#show ip bgp all summary
+BGP router identifier 10.10.10.1, local AS number 65000
+BGP table version is 18, main routing table version 18
+
+Neighbor        V    AS MsgRcvd MsgSent TblVer InQ OutQ Up/Down   State/PfxRcd
+192.0.2.1       4 65010    162      149    18   0    0  00:14:32 Active
+192.0.2.2       4 65020    948      931    18   0    0  3d01h    Active
+
+------------------------------------------------------
+
+C9300-STACK#show switch
+Switch/Stack Mac Address : aabb.ccdd.eeff
+H/W Current
+Switch#  Role      Mac Address     Priority Version  State
+----------------------------------------------------------
+1        Standby   aabb.ccdd.ee01   15       V02      Ready
+2        Active    aabb.ccdd.ee02   14       V02      Ready
+3        Member    aabb.ccdd.ee03   13       V02      Ready
+4        Member    aabb.ccdd.ee04   12       V02      Ready
+5        Member    aabb.ccdd.ee05   11       V02      Ready
+6        Member    aabb.ccdd.ee06   10       V02      Ready
